@@ -1,0 +1,12 @@
+{
+    "id": "{E4B8F2A1-3C5D-4E6F-A7B8-9C0D1E2F3A4B}",
+    "name": "RemoteTray",
+    "author": "Stephan Sprick",
+    "url": "",
+    "compatibility": {
+        "version": "7.1"
+    },
+    "version": "0.1.0",
+    "build": 1,
+    "date": 2023010
+}

@@ -1,0 +1,72 @@
+{
+    "elements": [
+        {
+            "type": "ExpansionPanel",
+            "caption": "Verbindung Test",
+            "expanded": true,
+            "items": [
+                {
+                    "type": "ValidationTextBox",
+                    "name": "Host",
+                    "caption": "Host / IP-Adresse",
+                    "validate": "^.+$"
+                },
+                {
+                    "type": "NumberSpinner",
+                    "name": "Port",
+                    "caption": "Port",
+                    "minimum": 1,
+                    "maximum": 65535
+                },
+                {
+                    "type": "PasswordTextBox",
+                    "name": "ApiKey",
+                    "caption": "API-Key"
+                }
+            ]
+        },
+        {
+            "type": "ExpansionPanel",
+            "caption": "Einstellungen",
+            "items": [
+                {
+                    "type": "NumberSpinner",
+                    "name": "UpdateInterval",
+                    "caption": "Aktualisierungsintervall (Sekunden)",
+                    "minimum": 0,
+                    "maximum": 3600,
+                    "suffix": " s"
+                }
+            ]
+        }
+    ],
+    "actions": [
+        {
+            "type": "Button",
+            "caption": "Verbindung testen",
+            "onClick": "echo RT_GetStatus($id);"
+        },
+        {
+            "type": "Button",
+            "caption": "Status aktualisieren",
+            "onClick": "RT_UpdateStatus($id);"
+        }
+    ],
+    "status": [
+        {
+            "code": 102,
+            "icon": "active",
+            "caption": "Aktiv"
+        },
+        {
+            "code": 104,
+            "icon": "inactive",
+            "caption": "Fehler — Konfiguration oder Netzwerk prüfen"
+        },
+        {
+            "code": 200,
+            "icon": "inactive",
+            "caption": "Nicht konfiguriert"
+        }
+    ]
+}
